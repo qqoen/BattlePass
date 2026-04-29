@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 417720d3f51a11543a9a39cc4c5c9c0a, type: 3}
+  m_Name: RewardIcons
+  m_EditorClassIdentifier: Assembly-CSharp::RewardIcons
+  Icons:
+  - RewardType: 1
+    Icon: {fileID: 21300000, guid: c41b98d1b04971a4490d6700bdfccc53, type: 3}
+  - RewardType: 2
+    Icon: {fileID: 21300000, guid: 7352956d3fc9fca409f5b46d84176915, type: 3}
+  DefaultIcon: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}

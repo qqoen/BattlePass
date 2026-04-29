@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbbdc330b1cbc84b9661d6b05948644, type: 3}
+  m_Name: TestSeason
+  m_EditorClassIdentifier: Assembly-CSharp::Season
+  Days:
+  - FreeReward:
+      Type: 1
+      Amount: 100
+    PremiumReward:
+      Type: 2
+      Amount: 10
+    UnlockRank: 1
+  - FreeReward:
+      Type: 1
+      Amount: 120
+    PremiumReward:
+      Type: 2
+      Amount: 12
+    UnlockRank: 2
+  - FreeReward:
+      Type: 1
+      Amount: 120
+    PremiumReward:
+      Type: 2
+      Amount: 12
+    UnlockRank: 3
+  - FreeReward:
+      Type: 1
+      Amount: 120
+    PremiumReward:
+      Type: 2
+      Amount: 12
+    UnlockRank: 4
+  - FreeReward:
+      Type: 1
+      Amount: 120
+    PremiumReward:
+      Type: 2
+      Amount: 12
+    UnlockRank: 5
+  - FreeReward:
+      Type: 1
+      Amount: 120
+    PremiumReward:
+      Type: 2
+      Amount: 12
+    UnlockRank: 6
+  - FreeReward:
+      Type: 1
+      Amount: 120
+    PremiumReward:
+      Type: 2
+      Amount: 12
+    UnlockRank: 7
